@@ -4,6 +4,11 @@
 A living city for every Doge. Play together, build your home, see the world.<br>
 Building on DogeOS.</p>
 
+<p align="center">
+<a href="https://discord.gg/6gqY6XkaAn"><img src="img/btn-discord.png" alt="Discord" height="41"></a>
+<a href="https://www.youtube.com/@PlayDogeCity"><img src="img/btn-youtube.png" alt="YouTube" height="41"></a>
+</p>
+
 <img src="img/title-games.png" alt="Games for every Doge" width="100%">
 
 <table>
@@ -50,7 +55,7 @@ Building on DogeOS.</p>
 | Step | State |
 |---|---|
 | Playable preview with computer opponents | Ready, being polished |
-| New Doge, new city, 42 world streets | In progress |
+| New Doge, new city, 42 world streets | Ready, being polished |
 | Login and wallet on DogeOS testnet | Next |
 | Online matches with real players | After that |
 | More games and new places | Always |
