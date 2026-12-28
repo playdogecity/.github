@@ -5,7 +5,9 @@ A living city for every Doge. Play together, build your home, see the world.<br>
 Building on DogeOS.</p>
 
 <p align="center">
+<a href="https://x.com/PlayDogeCity"><img src="img/btn-x.png" alt="X" height="41"></a>
 <a href="https://discord.gg/6gqY6XkaAn"><img src="img/btn-discord.png" alt="Discord" height="41"></a>
+<a href="https://t.me/PlayDogeCity"><img src="img/btn-telegram.png" alt="Telegram" height="41"></a>
 <a href="https://www.youtube.com/@PlayDogeCity"><img src="img/btn-youtube.png" alt="YouTube" height="41"></a>
 </p>
 
